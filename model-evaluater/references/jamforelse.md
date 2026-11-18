@@ -21,7 +21,7 @@ Kostnadsaxeln anges i USD. Nämnaren är obekräftad. Godkännande kräver här 
 
 ## GDPval v2 (internt)
 
-Sista kolumnen är en härledd delkostnad i USD med lanseringspriset 10 USD respektive 40 USD per miljon utdatatoken för Sol respektive Astra. Indata, cache och omtag tillkommer i en arbetskalkyl.
+Sista kolumnen är en härledd delkostnad i USD med lanseringspriset 10 USD respektive 40 USD per miljon utdatatoken för GPT-6.2 Sol respektive GPT-6.2 Astra. Indata, cache och omtag tillkommer i en arbetskalkyl.
 
 | Modell | Resonemangsinsats | Utdatatoken | Poäng | Enbart utdata (USD) |
 |---|---|---|---|---:|

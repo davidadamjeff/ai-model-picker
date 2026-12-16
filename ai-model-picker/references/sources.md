@@ -1,5 +1,7 @@
 # Source register
 
+See [GPT-6.3 Astra](gpt-6-3-astra.md) for terminal coding, migration, science, legal tasks and media. The table below covers the November release.
+
 | Task | Closest measurement | Origin and limitation |
 |---|---|---|
 | Legal deliverable reviewed for material hallucinations | Harvey-LAB-AA v1.1 | Figures come via OpenAI's launch. The denominator of the cost axis is unconfirmed. |

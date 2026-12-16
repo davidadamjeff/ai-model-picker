@@ -14,11 +14,12 @@ Model results and prices come from the saved [launch article](https://openai.com
 
 ## Calculate cost for the task
 
-API prices from the launch article, USD per million tokens:
+GPT-6.2 launch rates and [GPT-6.3 Astra standard rates](https://openai.com/index/introducing-gpt-6-3-astra/) checked 2026-12-16, USD per million tokens:
 
 | Model | Regular input | Cached input, read | Output |
 |---|---:|---:|---:|
 | GPT-6.2 Sol | 2 | 0.10 | 10 |
+| GPT-6.3 Astra | 8 | 0.40 | 40 |
 | GPT-6.2 Astra | 8 | 0.40 | 40 |
 
 For a one-off job, estimate input and output, including billed reasoning tokens. For repeated jobs, use actual usage and split input into regular input, cache reads and any billed cache writes per the current price list. Add up the cost of all attempts and divide by the number of accepted deliveries. If no delivery is accepted, report the usage and zero accepted.

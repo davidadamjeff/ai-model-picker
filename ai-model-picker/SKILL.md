@@ -14,6 +14,24 @@ Start from the work already in progress. Identify the deliverable, which errors 
 3. Prefer the user's own comparable runs when they reflect the real material, tools and acceptance criteria. Then weigh independent measurements and vendor tests by relevance and method. Identify who ran the test, and don't count republished results as new evidence.
 4. Give the first choice, the reason, an estimated cost with its unit, and the condition that would change the choice. Rate confidence as high, moderate or low, justified by how close the evidence is to the task. Where knowledge is missing, give a testable hypothesis. Keep measured cost, calculated cost and subscription usage limits apart.
 
+## Select candidates before ranking
+
+Default selection as of 2026-12-16. A = active, R = reserve, U = phased out of default recommendations.
+
+| Model | Low | Medium | High | Extra high | Max |
+|---|---|---|---|---|---|
+| GPT-6.2 Sol | A | A | A | A | A |
+| GPT-6.3 Astra | A | A | A | R | A |
+| GPT-6.2 Astra | U | R | R | R | R |
+| GPT-6.1 Sol | R | U | U | U | U |
+| GPT-6 Astra | U | U | U | U | U |
+
+Start with available active options that meet the task requirements. Check relevant measurements for reserves too. Include a reserve when it offers a concrete advantage on this task or covers a requirement the active options miss. Briefly explain the exception. Show phased-out options only on explicit request or when the user is limited to them. These labels describe this skill’s selection policy. Evaluate unclassified models including GPT-6 Luna and GPT-6.1 Terra, and persistent mode, separately.
+
+Filter within the same test, environment and cost measure. Drop a candidate from the ranking if another feasible choice costs less for at least the same quality or costs the same for higher quality. For uncertain results or partial costs, limit the conclusion to the observed metric. Show explicitly requested exclusions as unranked comparisons. Allow fewer than three ranked choices.
+
+Example from [PatchBench in the November release](https://openai.com/index/introducing-gpt-6-2-astra-sol/). GPT-6.2 Sol · max scores 75.6% at $0.85. For higher quality, bring back GPT-6.2 Astra · extra high as a reserve at 79.7% for $2.45. GPT-6.2 Astra · max scores the same 79.7% at $4.18 and drops out for this test.
+
 ## Show the best-value options first
 
 Show a scatter plot directly above the ranked Markdown table when at least two rows have comparable numeric cost and quality. Generate and embed it in the answer with an available charting tool. Use the same data as the table: cost on the x-axis and score on the y-axis, with units and test names. Label points with model and level, highlight the first choice and set comparison rows apart. Give different tests or cost units separate charts. Leave out points with unknown values but keep their rows in the table. If images aren't supported or the data is too thin, show the table directly. Normally show the three most relevant combinations, with the best choice as number 1. State the task and selection basis in a short line above the table. Use the columns **Rank | Model and level | Score | Cost | Why here?**. Spell out test name, unit and what the cost covers, ideally in the column header. When several examples have different quality measures or different winners, give each its own small table.

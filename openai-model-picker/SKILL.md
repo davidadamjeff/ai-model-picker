@@ -1,5 +1,5 @@
 ---
-name: ai-model-picker
+name: openai-model-picker
 description: Recommend an AI model and reasoning level for a concrete task based on quality requirements, measured performance and cost. Use when choosing a model, comparing models, or planning a small head-to-head trial on the user's own tasks.
 ---
 
